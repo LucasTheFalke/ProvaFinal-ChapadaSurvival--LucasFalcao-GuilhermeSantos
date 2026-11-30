@@ -88,7 +88,7 @@ This project was developed with human game design, art integration, level assemb
 * **Claude** — *Anthropic*
 
 > **Known Issues / Current Version Disclaimer:**
-> Please note that this build still contains a few notable bugs. Spamming shots against heavy zombies (Tanks) may cancel their hitbox and freeze the enemy in place. Additionally, several map tiles use a simple sorting-order setup, so occasional noclips and tiles lacking collision physics are common in this version. The sound effects are also absent due to the copyright policies in the UnityPlay platform.
+> Please note that this build still contains a few notable bugs. Spamming shots against heavy zombies (Tanks) may cancel their hitbox and freeze the enemy in place. Additionally, several map tiles use a simple sorting-order setup, so occasional noclips and tiles lacking collision physics are common in this version. The sound effects are also absent due to the copyright policies in the UnityPlay platform. The AI of main zombies is also contain simple AI setup, which may cause zombies to get stuck between walls or ignore phisical obstacles.
 
 ---
 
@@ -181,7 +181,7 @@ Este projeto foi desenvolvido com game design, integração de assets, montagem 
 * **Claude** — *Anthropic*
 
 > **Problemas Conhecidos / Aviso da Versão Atual:**
-> Vale ressaltar que esta versão ainda conta com alguns bugs relevantes. Disparar repetidamente (*spam* de tiros) contra zumbis pesados (Tanks) pode anular a hitbox e travar o inimigo no lugar. Além disso, muitos tiles do mapa utilizam uma configuração simples de ordem de exibição (*sorting order*), tornando comuns ocorrências de *noclip* e tiles sem física de colisão nesta versão. Efeitos Sonoros também se ausentam da versão, em decorrência de políticas referentes ao copyright na plataforma UnityPlay.
+> Vale ressaltar que esta versão ainda conta com alguns bugs relevantes. Disparar repetidamente (*spam* de tiros) contra zumbis pesados (Tanks) pode anular a hitbox e travar o inimigo no lugar. Além disso, muitos tiles do mapa utilizam uma configuração simples de ordem de exibição (*sorting order*), tornando comuns ocorrências de *noclip* e tiles sem física de colisão nesta versão. Efeitos Sonoros também se ausentam da versão, em decorrência de políticas referentes ao copyright na plataforma UnityPlay. Os zumbis também contam com um sistema de IA simplificado, o que pode ocasionar em NPCs ignorando barreiras e obstáculos, sem possuir "noção" de desvio e, muitas vezes, se encontrando presos em paredes físicas.
 
 ---
 
