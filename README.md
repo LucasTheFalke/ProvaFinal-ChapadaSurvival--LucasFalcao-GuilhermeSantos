@@ -18,7 +18,7 @@
 
 ### High Concept
 
-**Survive the Outbreak** is a tense 2D isometric survival action game built in Unity where a lone survivor is trapped inside a quarantined rural compound overrun by the infected. With a lethal chemical gas rapidly closing in on the perimeter, the player has only four minutes to venture out from their stalled escape vehicle, scavenge five scattered fuel canisters, manage scarce medical supplies, and fight through distinct zombie archetypes before making a final dash back to the car.
+**Survive the Outbreak** is a tense 2D isometric survival action game built in Unity where a lone survivor is trapped inside a quarantined rural town in the Chapada Diamantina, Bahia compound overrun by the infected. With a lethal chemical gas rapidly closing in on the perimeter, the player has only four minutes to venture out from their stalled escape vehicle, scavenge five scattered fuel canisters, manage scarce medical supplies, and fight through distinct zombie archetypes before making a final dash back to the car. You need to get back to Lençóis as soon as possible!
 
 Designed around immediate, arcade-sharp responsiveness combined with survival-horror pressure, the game challenges players to balance risk and route planning on every run. Stepping into dilapidated houses dynamically reveals interiors beneath rooftops, every shot requires deliberate positioning and timing, and every encounter forces a tactical choice between conserving health, clearing threats, or sprinting toward the next fuel canister before the clock hits zero.
 
@@ -92,7 +92,7 @@ This project was developed with human game design, art integration, level assemb
 
 ### High Concept
 
-**Survive the Outbreak** é um jogo tenso de ação e sobrevivência isométrico 2D desenvolvido na Unity, no qual um sobrevivente fica preso em uma zona rural em quarentena tomada por infectados. Com uma nuvem de gás mortal avançando rapidamente sobre o perímetro, o jogador tem apenas quatro minutos para sair de perto do seu carro sem combustível, vasculhar o cenário em busca de cinco galões espalhados pelo mapa, gerenciar kits médicos escassos e enfrentar diferentes classes de zumbis antes de correr de volta ao veículo para escapar.
+**Survive the Outbreak** é um jogo tenso de ação e sobrevivência isométrico 2D desenvolvido na Unity, no qual um sobrevivente fica preso em uma zona rural em quarentena tomada por infectados. Com uma nuvem de gás mortal avançando rapidamente sobre o perímetro, o jogador tem apenas quatro minutos para sair de perto do seu carro sem combustível, vasculhar o cenário em busca de cinco galões espalhados pelo mapa, gerenciar kits médicos escassos e enfrentar diferentes classes de zumbis antes de correr de volta ao veículo para escapar. Você precisa voltar para Lençóis o mais rápido possível!
 
 Projetado em torno de controles diretos e responsivos aliados à pressão constante do gênero survival, o jogo exige equilíbrio entre risco, combate e escolha de rota a cada partida. Entrar em casas abandonadas revela suavemente o interior sob os telhados, cada disparo exige posicionamento preciso e cada encontro força uma decisão tática entre economizar vida, eliminar ameaças ou avançar rumo ao próximo galão antes que o cronômetro zere.
 
