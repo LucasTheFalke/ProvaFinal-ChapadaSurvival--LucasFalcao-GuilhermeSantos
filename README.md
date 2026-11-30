@@ -33,6 +33,8 @@ Designed around immediate, arcade-sharp responsiveness combined with survival-ho
 
 His convoy never made it to Lençóis. Entering Alvalavra, Silva’s silver sedan ran completely out of fuel, stranding him in a hostile rural perimeter just as a lethal gas began closing in on the area. Now stranded on foot with infected hordes roaming the roads and houses, Captain Silva has to scavenge five fuel canisters scattered across the map, keep his health intact with whatever medical kits he finds along the ground, and make it back to the vehicle before the four-minute gas countdown runs out.
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-30 at 12 17 31" src="https://github.com/user-attachments/assets/586fd48e-31ea-4866-9195-b0c76e758213" />
+
 ---
 
 ### Gameplay and Mechanics
@@ -129,6 +131,8 @@ Projetado em torno de controles diretos e responsivos aliados à pressão consta
 O **Capitão Silva** partiu em uma missão urgente de transporte de suprimentos médicos e alimentos com destino a Lençóis, levando a carga no porta-malas e no interior de seu sedã prata enquanto o surto se espalhava sem controle. Cada trecho pelas estradas rurais exigia atenção redobrada diante do avanço da infecção e do isolamento das rotas.
 
 Ele não chegou a completar a viagem até Lençóis. Ao alcançar a cidade de Alvalavra, o combustível do sedã prata acabou de vez, deixando-o preso em uma área rural tomada por zumbis justo quando um gás mortal passa a ameaçar o perímetro. Agora forçado a agir a pé entre casas e trilhas perigosas, o Capitão Silva precisa localizar cinco galões de combustível pelo cenário, usar kits de cura encontrados no chão para se manter vivo e retornar ao carro antes que o cronômetro de quatro minutos do gás mortal zere.
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-30 at 12 17 31" src="https://github.com/user-attachments/assets/586fd48e-31ea-4866-9195-b0c76e758213" />
 
 ---
 
