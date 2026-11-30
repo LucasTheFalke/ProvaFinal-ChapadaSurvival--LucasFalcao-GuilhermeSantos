@@ -1,4 +1,4 @@
-# Survive the Outbreak — 2D Isometric Zombie Survival
+# CHAPADA SURVIVAL — 2D Isometric Zombie Survival
 
 [![Watch Now](https://img.shields.io/badge/Watch%20Now-Gameplay%20Trailer-e11d48?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/tND_ttwaUQU)
 [![Play on Unity Play](https://img.shields.io/badge/Play%20on-Unity%20Play-0ea5e9?style=for-the-badge&logo=unity&logoColor=white)](https://play.unity.com/pt/games/710c18c2-3708-47a8-92d3-020fa539002a/chapada-survival)
