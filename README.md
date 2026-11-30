@@ -17,6 +17,8 @@
 [![Watch Now](https://img.shields.io/badge/Watch%20Now-Gameplay%20Trailer-e11d48?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/tND_ttwaUQU)
 [![Play on Unity Play](https://img.shields.io/badge/Play%20on-Unity%20Play-0ea5e9?style=for-the-badge&logo=unity&logoColor=white)](https://play.unity.com/pt/games/710c18c2-3708-47a8-92d3-020fa539002a/chapada-survival)
 
+<img width="1457" height="861" alt="Captura de tela 2026-11-30 122101" src="https://github.com/user-attachments/assets/d9254aea-64ac-4f01-a61c-01322bf3bd65" />
+
 ---
 
 ### High Concept
@@ -115,6 +117,8 @@ All visual assets from this collection are used legally in accordance with the S
 
 [![Assista Agora](https://img.shields.io/badge/Assista%20Agora-Gameplay%20Trailer-e11d48?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/tND_ttwaUQU)
 [![Jogar no Unity Play](https://img.shields.io/badge/Jogar%20no-Unity%20Play-0ea5e9?style=for-the-badge&logo=unity&logoColor=white)](https://play.unity.com/pt/games/710c18c2-3708-47a8-92d3-020fa539002a/chapada-survival)
+
+<img width="1457" height="861" alt="Captura de tela 2026-11-30 122101" src="https://github.com/user-attachments/assets/d9254aea-64ac-4f01-a61c-01322bf3bd65" />
 
 ---
 
