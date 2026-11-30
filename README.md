@@ -84,7 +84,7 @@ This project was developed with human game design, art integration, level assemb
 
 ---
 
-###Assets Credits
+### Assets Credits
 
 This project features 2D isometric environment tilesets, character sprites, and visual effects from the "Zombie Rural - HD Isometric Tileset" pack, created and illustrated by SmallScale Interactive.
 All visual assets from this collection are used legally in accordance with the Standard Unity Asset Store End User License Agreement (EULA). Copyright and all intellectual property rights regarding these original art assets remain the exclusive property of SmallScale Interactive. All rights reserved.
@@ -169,7 +169,7 @@ Este projeto foi desenvolvido com game design, integração de assets, montagem 
 
 ---
 
-###Créditos referentes à assets
+### Créditos referentes à assets
 
 Este projeto utiliza tilesets isométricos 2D de cenário, sprites de personagens e efeitos visuais provenientes do pacote "Zombie Rural - HD Isometric Tileset", criado e ilustrado por SmallScale Interactive.
 Todos os recursos visuais desta coleção são utilizados legalmente em conformidade com o Contrato de Licença de Usuário Final Padrão da Unity Asset Store (EULA). Os direitos autorais e toda a propriedade intelectual referentes a estas artes originais permanecem como propriedade exclusiva de SmallScale Interactive. Todos os direitos reservados.
