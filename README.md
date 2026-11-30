@@ -1,4 +1,7 @@
+
 # CHAPADA SURVIVAL — 2D Isometric Zombie Survival
+
+<img width="1408" height="768" alt="WhatsApp Image 2026-11-28 at 18 50 01 (1)" src="https://github.com/user-attachments/assets/5a6786af-41f3-42a6-b415-fe6ad4c06862" />
 
 [![Watch Now](https://img.shields.io/badge/Watch%20Now-Gameplay%20Trailer-e11d48?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/tND_ttwaUQU)
 [![Play on Unity Play](https://img.shields.io/badge/Play%20on-Unity%20Play-0ea5e9?style=for-the-badge&logo=unity&logoColor=white)](https://play.unity.com/pt/games/710c18c2-3708-47a8-92d3-020fa539002a/chapada-survival)
@@ -46,6 +49,8 @@ His convoy never made it to Lençóis. Entering Alvalavra, Silva’s silver seda
   * **Tank (Heavy):** Slow movement speed, heavy damage, and high HP—a durable bruiser that demands spacing and sustained fire[cite: 1].
 * **Game Flow & UI:** Full loop featuring Start Menu, How to Play manual overlay, live in-game HUD, Game Over screen (displaying total zombies eliminated), and Victory screen (displaying total escape time and zombies eliminated).
 
+ <img width="621" height="402" alt="WhatsApp_Image_2026-11-29_at_16 25 26-removebg-preview" src="https://github.com/user-attachments/assets/ce3a8a26-9ec7-43d5-8c07-446f5821119d" />
+
 ---
 
 ### Objective
@@ -53,6 +58,8 @@ His convoy never made it to Lençóis. Entering Alvalavra, Silva’s silver seda
 1. **Search and Collect Fuel:** Explore the quarantined rural zone and collect **5 fuel canisters** scattered across the map[cite: 1].
 2. **Watch Your Health & Clock:** Recover HP with ground medkits, survive encounters with different zombie classes, and complete your run before the 4-minute lethal gas countdown expires[cite: 1].
 3. **Return to the Vehicle:** Once all 5 fuel canisters are secured, return to the getaway car and make contact to trigger victory and record your final escape time[cite: 1].
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-29 at 16 13 14" src="https://github.com/user-attachments/assets/87860541-aaf5-4770-ae92-b52c2a82f1ca" />
 
 ---
 
@@ -139,6 +146,9 @@ Ele não chegou a completar a viagem até Lençóis. Ao alcançar a cidade de Al
   * **Tank (Pesado):** Movimento lento, dano alto e muito HP—um inimigo resistente que exige espaço, precisão e disparos contínuos[cite: 1].
 * **Fluxo de Telas e UI:** Ciclo completo com Menu Inicial, tela de Como Jogar (manual), HUD ativo durante a partida, tela de Game Over (exibindo total de zumbis eliminados) e tela de Vitória (exibindo o tempo total de fuga e o total de zumbis eliminados).
 
+ <img width="621" height="402" alt="WhatsApp_Image_2026-11-29_at_16 25 26-removebg-preview" src="https://github.com/user-attachments/assets/ce3a8a26-9ec7-43d5-8c07-446f5821119d" />
+
+
 ---
 
 ### Objetivo
@@ -146,6 +156,8 @@ Ele não chegou a completar a viagem até Lençóis. Ao alcançar a cidade de Al
 1. **Coletar os 5 Canisters:** Explore a área rural em quarentena e colete os **5 galões de combustível** espalhados pelo mapa[cite: 1].
 2. **Gerenciar Vida e Tempo:** Recupere HP com os kits de cura encontrados no chão, sobreviva aos encontros com as classes de zumbis e conclua a coleta antes que o cronômetro de 4 minutos do gás mortal zere[cite: 1].
 3. **Voltar ao Automóvel:** Com os 5 canisters coletados, retorne até o carro e encoste nele para ativar a vitória e registrar seu tempo final[cite: 1].
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-29 at 16 13 14" src="https://github.com/user-attachments/assets/87860541-aaf5-4770-ae92-b52c2a82f1ca" />
 
 ---
 
