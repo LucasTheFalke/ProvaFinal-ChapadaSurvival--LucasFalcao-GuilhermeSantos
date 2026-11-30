@@ -85,5 +85,5 @@
 
 ### Plataforma
 
-* **Motor:** Unity (2D / Isométrico)
+* **Motor:** Unity Ver 6.000.6.2f1 (2D / Isométrico)
 * **Plataforma:** Web / Navegador via **Unity Play** (controles no teclado)
