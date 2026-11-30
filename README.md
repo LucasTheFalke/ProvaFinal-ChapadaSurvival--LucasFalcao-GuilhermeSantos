@@ -24,6 +24,14 @@ Designed around immediate, arcade-sharp responsiveness combined with survival-ho
 
 ---
 
+## InGame Lore
+
+**Captain Silva** was dispatched on an urgent humanitarian supply run bound for Lençóis, carrying vital medical supplies and food rations packed inside his silver sedan as the outbreak spiraled out of control. Every mile through the rural roads meant racing against collapsing checkpoints, dwindling radio contact, and the spread of infection.
+
+His convoy never made it to Lençóis. Entering Alvalavra, Silva’s silver sedan ran completely out of fuel, stranding him in a hostile rural perimeter just as a lethal gas began closing in on the area. Now stranded on foot with infected hordes roaming the roads and houses, Captain Silva has to scavenge five fuel canisters scattered across the map, keep his health intact with whatever medical kits he finds along the ground, and make it back to the vehicle before the four-minute gas countdown runs out.
+
+---
+
 ### Gameplay and Mechanics
 
 * **Movement & Aiming:** Move across the map using `WASD` (as shown in the field manual) or the arrow keys, featuring diagonal release tolerance so 8-directional movement and aiming remain smooth and accurate[cite: 1].
@@ -106,6 +114,14 @@ All visual assets from this collection are used legally in accordance with the S
 **Survive the Outbreak** é um jogo tenso de ação e sobrevivência isométrico 2D desenvolvido na Unity, no qual um sobrevivente fica preso em uma zona rural em quarentena tomada por infectados. Com uma nuvem de gás mortal avançando rapidamente sobre o perímetro, o jogador tem apenas quatro minutos para sair de perto do seu carro sem combustível, vasculhar o cenário em busca de cinco galões espalhados pelo mapa, gerenciar kits médicos escassos e enfrentar diferentes classes de zumbis antes de correr de volta ao veículo para escapar. Você precisa voltar para Lençóis o mais rápido possível!
 
 Projetado em torno de controles diretos e responsivos aliados à pressão constante do gênero survival, o jogo exige equilíbrio entre risco, combate e escolha de rota a cada partida. Entrar em casas abandonadas revela suavemente o interior sob os telhados, cada disparo exige posicionamento preciso e cada encontro força uma decisão tática entre economizar vida, eliminar ameaças ou avançar rumo ao próximo galão antes que o cronômetro zere.
+
+---
+
+### Narrativa 
+
+O **Capitão Silva** partiu em uma missão urgente de transporte de suprimentos médicos e alimentos com destino a Lençóis, levando a carga no porta-malas e no interior de seu sedã prata enquanto o surto se espalhava sem controle. Cada trecho pelas estradas rurais exigia atenção redobrada diante do avanço da infecção e do isolamento das rotas.
+
+Ele não chegou a completar a viagem até Lençóis. Ao alcançar a cidade de Alvalavra, o combustível do sedã prata acabou de vez, deixando-o preso em uma área rural tomada por zumbis justo quando um gás mortal passa a ameaçar o perímetro. Agora forçado a agir a pé entre casas e trilhas perigosas, o Capitão Silva precisa localizar cinco galões de combustível pelo cenário, usar kits de cura encontrados no chão para se manter vivo e retornar ao carro antes que o cronômetro de quatro minutos do gás mortal zere.
 
 ---
 
