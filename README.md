@@ -1,4 +1,4 @@
-# CHAPADA SURVIVAL — 2D Isometric Zombie Survival
+# Survive the Outbreak — 2D Isometric Zombie Survival
 
 [![Watch Now](https://img.shields.io/badge/Watch%20Now-Gameplay%20Trailer-e11d48?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/tND_ttwaUQU)
 [![Play on Unity Play](https://img.shields.io/badge/Play%20on-Unity%20Play-0ea5e9?style=for-the-badge&logo=unity&logoColor=white)](https://play.unity.com/pt/games/710c18c2-3708-47a8-92d3-020fa539002a/chapada-survival)
@@ -9,81 +9,145 @@
 
 ## English Version
 
+### Watch Now & Play on Unity Play
+
+[![Watch Now](https://img.shields.io/badge/Watch%20Now-Gameplay%20Trailer-e11d48?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/tND_ttwaUQU)
+[![Play on Unity Play](https://img.shields.io/badge/Play%20on-Unity%20Play-0ea5e9?style=for-the-badge&logo=unity&logoColor=white)](https://play.unity.com/pt/games/710c18c2-3708-47a8-92d3-020fa539002a/chapada-survival)
+
 ---
 
 ### High Concept
 
-**Survive the Outbreak** is a 2D isometric survival action game developed in Unity where the player explores a rural outbreak zone, fends off infected hordes, scavenges for fuel canisters, and races against a lethal gas countdown to escape by car[cite: 1]. Blending tense resource management with responsive top-down/isometric movement and directional shooting, every second counts as danger closes in from both the horde and the ticking clock[cite: 1].
+**Survive the Outbreak** is a tense 2D isometric survival action game built in Unity where a lone survivor is trapped inside a quarantined rural compound overrun by the infected. With a lethal chemical gas rapidly closing in on the perimeter, the player has only four minutes to venture out from their stalled escape vehicle, scavenge five scattered fuel canisters, manage scarce medical supplies, and fight through distinct zombie archetypes before making a final dash back to the car.
+
+Designed around immediate, arcade-sharp responsiveness combined with survival-horror pressure, the game challenges players to balance risk and route planning on every run. Stepping into dilapidated houses dynamically reveals interiors beneath rooftops, every shot requires deliberate positioning and timing, and every encounter forces a tactical choice between conserving health, clearing threats, or sprinting toward the next fuel canister before the clock hits zero.
 
 ---
 
 ### Gameplay and Mechanics
 
-* **Movement & Aiming:** Move through the map using the movement keys (`WASD` as shown in the field manual, and arrow keys supported in `PlayerController`) with diagonal release tolerance so aiming stays smooth in 8 directions[cite: 1].
-* **Shooting & Combat:** Press `Space` to fire directional shots that check wall occlusion and hit infected targets, briefly halting movement during the shot window and triggering hit/blood feedback[cite: 1].
-* **Health, Healing & Damage Feedback:** Monitor the HP bar in the top-left corner and pick up medical kits found along the ground to recover health[cite: 1]. Taking damage triggers invulnerability frames, sprite flashing, and a subtle red screen flash, while lethal damage transitions into the Game Over screen[cite: 1].
-* **Lethal Gas Timer:** A 4-minute countdown (`4:00` down to `0:00`) tracks the time remaining before the lethal gas hits—if time runs out before escaping, the run ends in defeat.
-* **Roof Visibility:** Moving under building roofs smoothly fades roof tilemaps so the player retains clear sightlines indoors.
-* **Camera Follow:** A smooth camera system tracks the player with configurable damping and subtle look-ahead along movement direction.
+* **Movement & Aiming:** Move across the map using `WASD` (as shown in the field manual) or the arrow keys, featuring diagonal release tolerance so 8-directional movement and aiming remain smooth and accurate[cite: 1].
+* **Shooting & Combat:** Press `Space` to fire directional shots that respect wall occlusion, briefly anchor the player during the shot window, knock back and stun infected targets, and increment the elimination counter upon kills[cite: 1].
+* **Health, Healing & Damage Feedback:** Monitor the HP bar in the top-left corner and collect medical kits found along the ground to restore health[cite: 1]. Taking damage triggers invulnerability frames, sprite flashing, and a subtle red screen vignette flash, while reaching zero HP triggers the death state and transitions to the Game Over screen[cite: 1].
+* **Lethal Gas Timer:** A 4-minute countdown (`4:00` down to `0:00`) tracks the time remaining before the lethal gas blankets the area—if the timer reaches zero before extraction, the player succumbs to the gas and the run ends in defeat.
+* **Roof Visibility:** Entering buildings smoothly fades roof tilemaps (`Roof` and `RoofDetails`) so the player maintains clear indoor visibility without losing environmental depth.
+* **Camera Follow:** A smooth camera controller tracks the player with configurable damping and subtle look-ahead in the direction of movement.
 * **Zombie Archetypes:**
-  * **Banshee (Fast):** High movement speed, low damage, and low HP—punishes players who get surrounded or hesitate.
-  * **Average (Standard):** Balanced movement speed, moderate damage, and medium HP—the core threat across the outbreak zone[cite: 1].
-  * **Tank (Heavy):** Slow movement speed, heavy damage, and high HP—acts as a tough bruiser that demands positioning and sustained fire[cite: 1].
-* **Game Flow & UI:** Includes Start screen, How to Play screen, in-game HUD, Game Over screen (displaying eliminated zombies), and Victory screen (displaying total escape time and eliminated zombies).
+  * **Banshee (Fast):** High movement speed, low damage, and low HP—punishes hesitation and quickly closes distance[cite: 1].
+  * **Average (Standard):** Balanced movement speed, moderate damage, and medium HP—the core threat roaming the outbreak zone[cite: 1].
+  * **Tank (Heavy):** Slow movement speed, heavy damage, and high HP—a durable bruiser that demands spacing and sustained fire[cite: 1].
+* **Game Flow & UI:** Full loop featuring Start Menu, How to Play manual overlay, live in-game HUD, Game Over screen (displaying total zombies eliminated), and Victory screen (displaying total escape time and zombies eliminated).
 
 ---
 
 ### Objective
 
-1. **Search and Collect Fuel:** Explore the outbreak area and collect **5 fuel canisters** scattered across the map[cite: 1].
-2. **Watch Your Health & Clock:** Manage HP with medkits, stay clear of lethal zombie attacks, and reach extraction before the lethal gas timer expires[cite: 1].
-3. **Return to the Vehicle:** Once all 5 fuel canisters are collected, head back to the car and make contact to trigger victory and record your completion time[cite: 1].
+1. **Search and Collect Fuel:** Explore the quarantined rural zone and collect **5 fuel canisters** scattered across the map[cite: 1].
+2. **Watch Your Health & Clock:** Recover HP with ground medkits, survive encounters with different zombie classes, and complete your run before the 4-minute lethal gas countdown expires[cite: 1].
+3. **Return to the Vehicle:** Once all 5 fuel canisters are secured, return to the getaway car and make contact to trigger victory and record your final escape time[cite: 1].
+
+---
+
+### Controls & Architecture Overview
+
+| Key / Input | Action |
+| :--- | :--- |
+| `W A S D` / `Arrow Keys` | 8-directional movement & aiming[cite: 1] |
+| `Space` | Fire weapon in facing direction[cite: 1] |
+
+* **`PlayerController.cs`:** Handles 8-directional movement with diagonal tolerance, directional raycast/circlecast shooting, HP/medkit healing, damage feedback, gas death state, and victory freeze.
+* **`ZumbiController.cs`:** Manages detection range, pursuit, attack cooldowns, hit stun/knockback, death physics cleanup, and score reporting.
+* **`CanisterColetavel.cs` & `CarroVitoria.cs`:** Linked collection and extraction system requiring 5 canisters before touching the car triggers victory.
+* **`MenuInicialUI.cs`:** Centralizes game states (`Time.timeScale`), menus, the 4-minute lethal gas countdown, escape timer, canister counter, and zombie elimination score.
+* **`RoofVisibility.cs` & `SmoothCameraFollow.cs`:** Handles smooth rooftop transparency indoors and damped camera tracking.
 
 ---
 
 ### Platform
 
-* **Engine:** Unity (2D / Isometric)
+* **Engine:** Unity ver 6.000.6.2f1 (2D / Isometric)
 * **Target Platform:** WebGL / Browser via **Unity Play** (desktop keyboard controls)
+
+---
+
+### Development Transparency & AI Usage
+
+This project was developed with human game design, art integration, level assembly, testing, and code adjustments assisted by generative AI tools for scripting iteration, debugging, and documentation:
+
+* **Gemini** — *Google*
+* **ChatGPT** — *OpenAI*
+* **Claude** — *Anthropic*
 
 ---
 ---
 
 ## Versão em Português
 
+### Assista Agora & Jogue no Unity Play
+
+[![Assista Agora](https://img.shields.io/badge/Assista%20Agora-Gameplay%20Trailer-e11d48?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/tND_ttwaUQU)
+[![Jogar no Unity Play](https://img.shields.io/badge/Jogar%20no-Unity%20Play-0ea5e9?style=for-the-badge&logo=unity&logoColor=white)](https://play.unity.com/pt/games/710c18c2-3708-47a8-92d3-020fa539002a/chapada-survival)
+
 ---
 
 ### High Concept
 
-**Survive the Outbreak** é um jogo de ação e sobrevivência isométrico 2D feito na Unity no qual o jogador enfrenta um surto em área rural, lida com hordas de zumbis, coleta galões de combustível e corre contra o tempo antes que um gás mortal tome conta da área para escapar de carro[cite: 1]. O jogo combina exploração, controle de recursos, tiro direcional e feedback visual imediato em uma disputa constante contra as ameaças do mapa e o relógio[cite: 1].
+**Survive the Outbreak** é um jogo tenso de ação e sobrevivência isométrico 2D desenvolvido na Unity, no qual um sobrevivente fica preso em uma zona rural em quarentena tomada por infectados. Com uma nuvem de gás mortal avançando rapidamente sobre o perímetro, o jogador tem apenas quatro minutos para sair de perto do seu carro sem combustível, vasculhar o cenário em busca de cinco galões espalhados pelo mapa, gerenciar kits médicos escassos e enfrentar diferentes classes de zumbis antes de correr de volta ao veículo para escapar.
+
+Projetado em torno de controles diretos e responsivos aliados à pressão constante do gênero survival, o jogo exige equilíbrio entre risco, combate e escolha de rota a cada partida. Entrar em casas abandonadas revela suavemente o interior sob os telhados, cada disparo exige posicionamento preciso e cada encontro força uma decisão tática entre economizar vida, eliminar ameaças ou avançar rumo ao próximo galão antes que o cronômetro zere.
 
 ---
 
 ### Gameplay e Mecânicas
 
-* **Movimentação e Direção:** Movimente-se pelo cenário (`WASD` indicado no manual, além do suporte a setas no `PlayerController`) com tolerância ao soltar teclas na diagonal para manter a direção estável em 8 direções[cite: 1].
-* **Disparo e Combate:** Pressione `Espaço` para atirar na direção atual, respeitando obstáculos/paredes e atingindo zumbis com feedback visual de impacto, recuo/atordoamento e contabilização de abates ao eliminar inimigos[cite: 1].
-* **Vida, Kits de Cura e Feedback de Dano:** Acompanhe o medidor de HP no canto superior esquerdo e colete kits médicos encontrados no chão para recuperar vida[cite: 1]. Ao sofrer dano, o jogador conta com janela de invulnerabilidade, piscar no sprite e flash vermelho sutil na tela; se a vida zera, o jogo transita para a tela de Game Over[cite: 1].
-* **Timer do Gás Mortal:** Um cronômetro regressivo de 4 minutos (`4:00` até `0:00`) marca o tempo até o gás mortal—se o tempo acabar antes da fuga, ocorre derrota.
-* **Visibilidade sob Telhados:** Ao entrar sob telhados de construções, o script de visibilidade reduz suavemente a transparência do telhado para manter o campo de visão do jogador.
-* **Câmera Suave:** Câmera com seguimento suavizado e avanço sutil (`look-ahead`) na direção do movimento do jogador.
+* **Movimentação e Direção:** Movimente-se pelo cenário utilizando `WASD` (conforme o manual do jogo) ou as setas do teclado, contando com tolerância ao soltar teclas na diagonal para manter a mira e o deslocamento firmes em 8 direções[cite: 1].
+* **Disparo e Combate:** Pressione `Espaço` para atirar na direção atual, respeitando paredes/obstáculos, travando brevemente o passo durante o disparo, aplicando recuo/atordoamento nos zumbis atingidos e contabilizando abates ao eliminá-los[cite: 1].
+* **Vida, Kits de Cura e Feedback de Dano:** Acompanhe o quadrado/barra de HP no canto superior esquerdo e colete kits de cura espalhados pelo chão para recuperar vida[cite: 1]. Ao sofrer dano, o personagem recebe janela de invulnerabilidade, piscar no sprite e flash vermelho sutil na tela; ao zerar o HP, ocorre a animação de morte e a abertura da tela de Game Over[cite: 1].
+* **Timer do Gás Mortal:** Um cronômetro regressivo de 4 minutos (`4:00` até `0:00`) marca o tempo restante antes que o gás mortal tome a região—se o tempo acabar antes da fuga, o jogador é abatido pelo gás e a partida termina em derrota.
+* **Visibilidade sob Telhados:** Ao entrar sob telhados de construções, o sistema de visibilidade reduz suavemente a opacidade dos tilemaps de telhado (`Roof` e `RoofDetails`), mantendo a leitura clara do ambiente interno.
+* **Câmera Suave:** Sistema de câmera com seguimento suavizado e avanço sutil (`look-ahead`) na direção em que o jogador se movimenta.
 * **Classes de Zumbis:**
-  * **Banshee (Rápido):** Alta velocidade de deslocamento, pouco dano e baixo HP—pressiona rápido e exige mobilidade[cite: 1].
-  * **Average (Padrão):** Velocidade moderada, dano médio e HP intermediário—a ameaça padrão espalhada pelo cenário[cite: 1].
-  * **Tank (Pesado):** Movimento lento, dano alto e muito HP—exige espaço, precisão e atenção para não ser encurralado[cite: 1].
-* **Fluxo de Telas e UI:** Conta com Menu Inicial, Como Jogar, HUD em partida, tela de Game Over (com contagem de zumbis abatidos) e tela de Vitória (exibindo o tempo total até a condição de vitória e os zumbis abatidos).
+  * **Banshee (Rápido):** Alta velocidade de movimento, pouco dano e baixo HP—pune qualquer hesitação e encurta distância rapidamente[cite: 1].
+  * **Average (Padrão):** Velocidade moderada, dano médio e HP intermediário—a ameaça padrão espalhada pela zona do surto[cite: 1].
+  * **Tank (Pesado):** Movimento lento, dano alto e muito HP—um inimigo resistente que exige espaço, precisão e disparos contínuos[cite: 1].
+* **Fluxo de Telas e UI:** Ciclo completo com Menu Inicial, tela de Como Jogar (manual), HUD ativo durante a partida, tela de Game Over (exibindo total de zumbis eliminados) e tela de Vitória (exibindo o tempo total de fuga e o total de zumbis eliminados).
 
 ---
 
 ### Objetivo
 
-1. **Coletar os 5 Canisters:** Vasculhe o mapa para coletar **5 galões de combustível**[cite: 1].
-2. **Sobreviver ao Surto e ao Relógio:** Mantenha o HP sob controle com kits de cura, desvie ou elimine os zumbis e cumpra o objetivo antes que o timer do gás mortal zere[cite: 1].
-3. **Voltar ao Carro:** Com os 5 canisters coletados, retorne até o automóvel e encoste nele para ativar a vitória e registrar seu tempo final[cite: 1].
+1. **Coletar os 5 Canisters:** Explore a área rural em quarentena e colete os **5 galões de combustível** espalhados pelo mapa[cite: 1].
+2. **Gerenciar Vida e Tempo:** Recupere HP com os kits de cura encontrados no chão, sobreviva aos encontros com as classes de zumbis e conclua a coleta antes que o cronômetro de 4 minutos do gás mortal zere[cite: 1].
+3. **Voltar ao Automóvel:** Com os 5 canisters coletados, retorne até o carro e encoste nele para ativar a vitória e registrar seu tempo final[cite: 1].
+
+---
+
+### Controles e Visão Geral da Arquitetura
+
+| Tecla / Comando | Ação |
+| :--- | :--- |
+| `W A S D` / `Setas` | Movimentação e mira em 8 direções[cite: 1] |
+| `Espaço` | Disparar na direção em que o personagem está virado[cite: 1] |
+
+* **`PlayerController.cs`:** Controla movimentação em 8 direções com tolerância diagonal, disparo direcional com verificação de parede, vida/cura por medkits, feedbacks visuais de dano, morte pelo gás e congelamento na vitória.
+* **`ZumbiController.cs`:** Gerencia alcance de detecção, perseguição, intervalo de ataque, atordoamento/recuo ao levar tiro, desativação de física/colisão ao morrer e registro de abates.
+* **`CanisterColetavel.cs` e `CarroVitoria.cs`:** Sistema interligado de coleta e extração que exige os 5 canisters antes de liberar a vitória ao encostar no carro.
+* **`MenuInicialUI.cs`:** Centraliza estados do jogo (`Time.timeScale`), menus, timer regressivo de 4 minutos do gás mortal, cronômetro da partida, contador de canisters e placar de zumbis eliminados.
+* **`RoofVisibility.cs` e `SmoothCameraFollow.cs`:** Gerenciam a transparência suave dos telhados em áreas internas e o acompanhamento suavizado da câmera.
 
 ---
 
 ### Plataforma
 
-* **Motor:** Unity Ver 6.000.6.2f1 (2D / Isométrico)
+* **Motor:** Unity ver 6.000.6.2f1 (2D / Isométrico)
 * **Plataforma:** Web / Navegador via **Unity Play** (controles no teclado)
+
+---
+
+### Transparência de Desenvolvimento e Uso de IA
+
+Este projeto foi desenvolvido com game design, integração de assets, montagem de cenário, testes e ajustes de código realizados pelo desenvolvedor, com apoio de ferramentas de inteligência artificial generativa para iteração de scripts, depuração e documentação:
+
+* **Gemini** — *Google*
+* **ChatGPT** — *OpenAI*
+* **Claude** — *Anthropic*
