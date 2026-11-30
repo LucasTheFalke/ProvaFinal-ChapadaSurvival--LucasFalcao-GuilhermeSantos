@@ -67,6 +67,7 @@ Designed around immediate, arcade-sharp responsiveness combined with survival-ho
 
 * **Engine:** Unity ver 6.000.6.2f1 (2D / Isometric)
 * **Target Platform:** WebGL / Browser via **Unity Play** (desktop keyboard controls)
+* **Device:** PC Windows/MacOS
 
 ---
 
@@ -80,6 +81,13 @@ This project was developed with human game design, art integration, level assemb
 
 > **Known Issues / Current Version Disclaimer:**
 > Please note that this build still contains a few notable bugs. Spamming shots against heavy zombies (Tanks) may cancel their hitbox and freeze the enemy in place. Additionally, several map tiles use a simple sorting-order setup, so occasional noclips and tiles lacking collision physics are common in this version. The sound effects are also absent due to the copyright policies in the UnityPlay platform.
+
+---
+
+###Assets Credits
+
+This project features 2D isometric environment tilesets, character sprites, and visual effects from the "Zombie Rural - HD Isometric Tileset" pack, created and illustrated by SmallScale Interactive.
+All visual assets from this collection are used legally in accordance with the Standard Unity Asset Store End User License Agreement (EULA). Copyright and all intellectual property rights regarding these original art assets remain the exclusive property of SmallScale Interactive. All rights reserved.
 
 ---
 ---
@@ -144,6 +152,7 @@ Projetado em torno de controles diretos e responsivos aliados à pressão consta
 
 * **Motor:** Unity ver 6.000.6.2f1 (2D / Isométrico)
 * **Plataforma:** Web / Navegador via **Unity Play** (controles no teclado)
+* **Dispositivo:** PC - Windows/MacOS
 
 ---
 
@@ -157,3 +166,11 @@ Este projeto foi desenvolvido com game design, integração de assets, montagem 
 
 > **Problemas Conhecidos / Aviso da Versão Atual:**
 > Vale ressaltar que esta versão ainda conta com alguns bugs relevantes. Disparar repetidamente (*spam* de tiros) contra zumbis pesados (Tanks) pode anular a hitbox e travar o inimigo no lugar. Além disso, muitos tiles do mapa utilizam uma configuração simples de ordem de exibição (*sorting order*), tornando comuns ocorrências de *noclip* e tiles sem física de colisão nesta versão. Efeitos Sonoros também se ausentam da versão, em decorrência de políticas referentes ao copyright na plataforma UnityPlay.
+
+---
+
+###Créditos referentes à assets
+
+Este projeto utiliza tilesets isométricos 2D de cenário, sprites de personagens e efeitos visuais provenientes do pacote "Zombie Rural - HD Isometric Tileset", criado e ilustrado por SmallScale Interactive.
+Todos os recursos visuais desta coleção são utilizados legalmente em conformidade com o Contrato de Licença de Usuário Final Padrão da Unity Asset Store (EULA). Os direitos autorais e toda a propriedade intelectual referentes a estas artes originais permanecem como propriedade exclusiva de SmallScale Interactive. Todos os direitos reservados.
+
