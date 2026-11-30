@@ -78,6 +78,9 @@ This project was developed with human game design, art integration, level assemb
 * **ChatGPT** — *OpenAI*
 * **Claude** — *Anthropic*
 
+> **Known Issues / Current Version Disclaimer:**
+> Please note that this build still contains a few notable bugs. Spamming shots against heavy zombies (Tanks) may cancel their hitbox and freeze the enemy in place. Additionally, several map tiles use a simple sorting-order setup, so occasional noclips and tiles lacking collision physics are common in this version.
+
 ---
 ---
 
@@ -151,3 +154,6 @@ Este projeto foi desenvolvido com game design, integração de assets, montagem 
 * **Gemini** — *Google*
 * **ChatGPT** — *OpenAI*
 * **Claude** — *Anthropic*
+
+> **Problemas Conhecidos / Aviso da Versão Atual:**
+> Vale ressaltar que esta versão ainda conta com alguns bugs relevantes. Disparar repetidamente (*spam* de tiros) contra zumbis pesados (Tanks) pode anular a hitbox e travar o inimigo no lugar. Além disso, muitos tiles do mapa utilizam uma configuração simples de ordem de exibição (*sorting order*), tornando comuns ocorrências de *noclip* e tiles sem física de colisão nesta versão.
